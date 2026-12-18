@@ -1,0 +1,12 @@
+name: filter-rejoin
+displayName: "Chat Filter & Rejoin 聊天过滤 & 自动重连"
+author: "七七~,DeepSeek"
+description: '''
+过滤服务器聊天与弹窗、掉线自动重连。
+Filters server chat and pop-up notifications, and automatically reconnects after a disconnect.
+'''
+version: "1.0"
+minGameVersion: "160.7"
+main: netclean.NetCleanMod
+hidden: true
+repo: "https://github.com/keainie77/mindustry-filter-rejoin"
