@@ -9,4 +9,4 @@ version: "1.0"
 minGameVersion: "160.7"
 main: netclean.NetCleanMod
 hidden: true
-repo: "https://github.com/keainie77/mindustry-filter-rejoin"
+repo: "keainie77/mindustry-filter-rejoin"
